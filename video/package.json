@@ -8,11 +8,11 @@
   "dependencies": {
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.1",
-    "@remotion/cli": "4.0.530",
+    "@remotion/cli": "4.0.549",
     "@remotion/effects": "4.0.530",
     "@remotion/google-fonts": "4.0.530",
     "@remotion/media": "4.0.530",
-    "@remotion/tailwind-v4": "4.0.530",
+    "@remotion/tailwind-v4": "4.0.549",
     "@remotion/three": "4.0.530",
     "@remotion/transitions": "4.0.530",
     "react": "19.2.3",
